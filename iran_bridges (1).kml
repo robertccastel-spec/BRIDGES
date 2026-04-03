@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Iran Strategic Bridges - Criticality Assessment</name>
+<Style id="tier1">
+  <IconStyle><color>ff0000ff</color><scale>1.3</scale>
+  <Icon><href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon>
+  </IconStyle>
+</Style>
+<Style id="tier2">
+  <IconStyle><color>ff0055ff</color><scale>1.2</scale>
+  <Icon><href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon>
+  </IconStyle>
+</Style>
+<Style id="tier3">
+  <IconStyle><color>ff00d7ff</color><scale>1.1</scale>
+  <Icon><href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon>
+  </IconStyle>
+</Style>
+<Folder>
+<name>Tier 1 - Critical</name>
+<Placemark>
+  <name>1</name>
+  <styleUrl>#tier1</styleUrl>
+  <Point><coordinates>49.0667,33.4833,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>2</name>
+  <styleUrl>#tier1</styleUrl>
+  <Point><coordinates>48.35,32.45,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>3</name>
+  <styleUrl>#tier1</styleUrl>
+  <Point><coordinates>48.6806,31.3327,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>4</name>
+  <styleUrl>#tier1</styleUrl>
+  <Point><coordinates>52.6833,36.2333,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>5</name>
+  <styleUrl>#tier1</styleUrl>
+  <Point><coordinates>44.7667,38.4667,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>6</name>
+  <styleUrl>#tier1</styleUrl>
+  <Point><coordinates>49.4,36.7333,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder>
+<name>Tier 2 - Significant</name>
+<Placemark>
+  <name>7</name>
+  <styleUrl>#tier2</styleUrl>
+  <Point><coordinates>48.35,33.4833,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>8</name>
+  <styleUrl>#tier2</styleUrl>
+  <Point><coordinates>51.25,36.0833,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>9</name>
+  <styleUrl>#tier2</styleUrl>
+  <Point><coordinates>46.1833,38.85,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>10</name>
+  <styleUrl>#tier2</styleUrl>
+  <Point><coordinates>45.6333,38.9333,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>11</name>
+  <styleUrl>#tier2</styleUrl>
+  <Point><coordinates>48.391,32.3813,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>12</name>
+  <styleUrl>#tier2</styleUrl>
+  <Point><coordinates>48.1767,30.431,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder>
+<name>Tier 3 - Important</name>
+<Placemark>
+  <name>13</name>
+  <styleUrl>#tier3</styleUrl>
+  <Point><coordinates>48.7648,32.8254,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>14</name>
+  <styleUrl>#tier3</styleUrl>
+  <Point><coordinates>50.4896,31.6414,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>15</name>
+  <styleUrl>#tier3</styleUrl>
+  <Point><coordinates>50.3929,31.747,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>16</name>
+  <styleUrl>#tier3</styleUrl>
+  <Point><coordinates>51.0,35.87,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>17</name>
+  <styleUrl>#tier3</styleUrl>
+  <Point><coordinates>48.8335,32.2607,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>18</name>
+  <styleUrl>#tier3</styleUrl>
+  <Point><coordinates>58.35,29.1,0</coordinates></Point>
+</Placemark>
+<Placemark>
+  <name>19</name>
+  <styleUrl>#tier3</styleUrl>
+  <Point><coordinates>61.2167,36.5333,0</coordinates></Point>
+</Placemark>
+</Folder>
+</Document>
+</kml>
